@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
@@ -13,7 +13,7 @@
 				</v8:item>
 			</Title>
 			<Group>AlwaysHorizontal</Group>
-			<ControlRepresentation>Picture</ControlRepresentation>
+			<ControlRepresentation>Button</ControlRepresentation>
 			<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="88"/>
 			<ChildItems>
 				<InputField name="АдресСервервRedis" id="81">
@@ -121,6 +121,7 @@
 						<InputField name="КлючиНаименование" id="14">
 							<DataPath>Ключи.Наименование</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 							<ContextMenu name="КлючиНаименованиеКонтекстноеМеню" id="15"/>
 							<ExtendedTooltip name="КлючиНаименованиеРасширеннаяПодсказка" id="16"/>
@@ -128,6 +129,7 @@
 						<InputField name="КлючиВремяЖизни" id="17">
 							<DataPath>Ключи.ВремяЖизни</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 							<ContextMenu name="КлючиВремяЖизниКонтекстноеМеню" id="18"/>
 							<ExtendedTooltip name="КлючиВремяЖизниРасширеннаяПодсказка" id="19"/>
@@ -242,6 +244,7 @@
 										<InputField name="ЗначниеМассивИндекс" id="51">
 											<DataPath>ЗначениеМассив.Индекс</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 											<Format>
 												<v8:item>
@@ -261,6 +264,7 @@
 										<InputField name="ЗначниеМассивЗначение" id="48">
 											<DataPath>ЗначениеМассив.Значение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 											<ContextMenu name="ЗначниеМассивЗначениеКонтекстноеМеню" id="49"/>
 											<ExtendedTooltip name="ЗначниеМассивЗначениеРасширеннаяПодсказка" id="50"/>
@@ -335,6 +339,7 @@
 										<InputField name="ЗначениеХэшТаблицаКлюч" id="67">
 											<DataPath>ЗначениеХэшТаблица.Ключ</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 											<ContextMenu name="ЗначениеХэшТаблицаКлючКонтекстноеМеню" id="68"/>
 											<ExtendedTooltip name="ЗначениеХэшТаблицаКлючРасширеннаяПодсказка" id="69"/>
@@ -342,6 +347,7 @@
 										<InputField name="ЗначениеХэшТаблицаЗначение" id="70">
 											<DataPath>ЗначениеХэшТаблица.Значение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 											<ContextMenu name="ЗначениеХэшТаблицаЗначениеКонтекстноеМеню" id="71"/>
 											<ExtendedTooltip name="ЗначениеХэшТаблицаЗначениеРасширеннаяПодсказка" id="72"/>
